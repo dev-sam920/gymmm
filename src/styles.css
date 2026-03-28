@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #100f00;
+  --color-primary: #f4ffc6;
+  --color-primary-container: #d1fc00;
+  --color-on-primary: #546600;
+  --color-secondary: #e2e2e5;
+  --color-secondary-container: #454749;
+  --color-on-surface: #fcf6b1;
+  --color-on-surface-variant: #b2ae6f;
+  --color-surface: #100f00;
+  --color-surface-bright: #302d00;
+  --color-surface-container-lowest: #000000;
+  --color-surface-container-low: #151400;
+  --color-surface-container: #1c1a00;
+  --color-surface-container-high: #222100;
+  --color-surface-container-highest: #292700;
+  --color-outline: #7b783e;
+  --color-outline-variant: #4c4a15;
+
+  --shadow-kinetic: 0px 20px 40px rgba(244, 255, 198, 0.04);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+.glass-nav {
+  background: rgba(16, 15, 0, 0.6);
+  backdrop-filter: blur(20px);
+}
+
+.primary-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+}
+
+.kinetic-glow:hover {
+  box-shadow: 0 0 20px rgba(244, 255, 198, 0.2);
+}
